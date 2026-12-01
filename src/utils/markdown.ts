@@ -1,4 +1,4 @@
-import { Lexer, marked, parse, type Token, type Tokens } from "marked";
+import { marked, type Tokens } from "marked";
 import * as passkeyIndexMd from "../../README.md";
 
 export function getReadMeData() {
