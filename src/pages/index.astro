@@ -34,22 +34,6 @@ const getAlignStyle = (align: string | null) => {
     : null;
 };
 
-const renderContent = ({
-  text,
-  header,
-}: {
-  text: string;
-  header: boolean;
-  align: string | null;
-}) => {
-  if (header) {
-    // Hide logo and features headers
-    if (text === "Logo" || text === "Features") {
-      return "";
-    }
-  }
-  return text;
-};
 
 const renderTableCells = (
   cells: Tokens.TableCell[],
@@ -60,6 +44,11 @@ const renderTableRows = (
   renderer = defaultRenderer
 ) => rows.map((row) => renderTableCells(row, renderer)).join("");
 
+const CELL_PURIFY_CONFIG = {
+  ALLOWED_TAGS: ["img", "a", "span", "strong", "em", "code"],
+  ALLOWED_ATTR: ["class", "src", "alt", "title", "href", "target", "rel"],
+};
+
 const defaultRenderer = new marked.Renderer();
 defaultRenderer.image = iconImageRenderer;
 defaultRenderer.tablerow = tableRowRenderer;
@@ -69,7 +58,10 @@ defaultRenderer.tablecell = (cell) => {
   if (cell.header && cell.text === "Logo") {
     content = "";
   } else {
-    content = websitesRenderer.parser.parseInline(cell.tokens);
+    content = DOMPurify.sanitize(
+      websitesRenderer.parser.parseInline(cell.tokens),
+      CELL_PURIFY_CONFIG
+    );
   }
 
   return `<div class="${cx(
@@ -103,7 +95,10 @@ websitesRenderer.tablecell = (cell) => {
   if (cell.header && ["Logo", "Features"].includes(cell.text)) {
     content = "";
   } else {
-    content = websitesRenderer.parser.parseInline(cell.tokens);
+    content = DOMPurify.sanitize(
+      websitesRenderer.parser.parseInline(cell.tokens),
+      CELL_PURIFY_CONFIG
+    );
   }
 
   return `<div class="${cx(
