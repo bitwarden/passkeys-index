@@ -3,10 +3,14 @@
  * profile. This prevents contributed SVG logos containing <script> elements or
  * event-handler attributes from executing JavaScript on the site's origin when
  * the file is opened directly.
+ *
+ * After sanitization, Prettier formats each file so the script output is
+ * byte-for-byte identical to what VSCode produces when "Format on Save" runs.
  */
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import DOMPurify from "isomorphic-dompurify";
+import prettier from "prettier";
 
 const LOGOS_DIR = new URL("../public/logos/", import.meta.url).pathname;
 
@@ -21,9 +25,17 @@ let sanitized = 0;
 for (const file of files) {
   const filePath = join(LOGOS_DIR, file);
   const original = readFileSync(filePath, "utf8");
-  const clean = DOMPurify.sanitize(original, SVG_CONFIG);
-  if (clean !== original) {
-    writeFileSync(filePath, clean, "utf8");
+
+  const sanitized_content = DOMPurify.sanitize(original, SVG_CONFIG);
+
+  const config = await prettier.resolveConfig(filePath);
+  const formatted = await prettier.format(sanitized_content, {
+    ...config,
+    parser: "html",
+  });
+
+  if (formatted !== original) {
+    writeFileSync(filePath, formatted, "utf8");
     console.warn(`[sanitize-logos] Rewrote ${file} (content changed)`);
     sanitized++;
   }
