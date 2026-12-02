@@ -5,11 +5,11 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro check && astro build",
+    "build": "node scripts/sanitize-logos.mjs && astro check && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
-  "dependencies": {
+  "devDependencies": {
     "@astrojs/check": "0.9.10",
     "@astrojs/mdx": "7.0.5",
     "@fontsource/dm-sans": "5.1.0",
@@ -17,8 +17,10 @@
     "astro-seo": "0.8.4",
     "autoprefixer": "10.5.4",
     "classnames": "2.5.1",
+    "isomorphic-dompurify": "4.8.0",
     "marked": "15.0.4",
     "postcss": "8.5.25",
+    "prettier": "3.10.1",
     "tailwindcss": "3.4.17",
     "typescript": "5.7.2"
   }
