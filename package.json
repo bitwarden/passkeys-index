@@ -18,7 +18,7 @@
     "autoprefixer": "10.5.4",
     "classnames": "2.5.1",
     "isomorphic-dompurify": "4.8.0",
-    "marked": "15.0.4",
+    "marked": "18.4.0",
     "postcss": "8.5.25",
     "prettier": "3.10.1",
     "tailwindcss": "3.4.17",

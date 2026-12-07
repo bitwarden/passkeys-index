@@ -1,9 +1,10 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "site",
-      "dependencies": {
+      "devDependencies": {
         "@astrojs/check": "0.9.10",
         "@astrojs/mdx": "7.0.5",
         "@fontsource/dm-sans": "5.1.0",
@@ -12,13 +13,11 @@
         "autoprefixer": "10.5.4",
         "classnames": "2.5.1",
         "isomorphic-dompurify": "4.8.0",
-        "marked": "15.0.4",
+        "marked": "18.4.0",
         "postcss": "8.5.25",
+        "prettier": "3.10.1",
         "tailwindcss": "3.4.17",
         "typescript": "5.7.2",
-      },
-      "devDependencies": {
-        "prettier": "3.10.1",
       },
     },
   },
@@ -685,7 +684,7 @@
 
     "markdown-table": ["markdown-table@3.1.0", "", {}, ""],
 
-    "marked": ["marked@15.0.4", "", { "bin": "bin/marked.js" }, ""],
+    "marked": ["marked@18.4.0", "", { "bin": { "marked": "bin/marked.js" } }, "sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A=="],
 
     "mdast-util-definitions": ["mdast-util-definitions@6.0.0", "", { "dependencies": { "@types/mdast": "^4.0.0", "@types/unist": "^3.0.0", "unist-util-visit": "^5.0.0" } }, ""],
 
