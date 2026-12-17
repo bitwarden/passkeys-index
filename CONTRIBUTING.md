@@ -77,16 +77,16 @@ image converted to SVG (`<image>` embedding a PNG/base64 blob).
 guidelines. Most companies publish brand guidelines you can follow to find the exact color codes.
 
 **Optimize the SVG with SVGO**: Be sure to optimize the SVG so that it's space-efficient.
-You can use this npx command as a convenience that uses our pre-defined SVGO config:
+You can use this pnpm command as a convenience that uses our pre-defined SVGO config:
 ```bash
-npx svgo --config svgo.config.mjs public/logos/example.svg -o public/logos/example.svg
+pnpm dlx svgo --config svgo.config.mjs public/logos/example.svg -o public/logos/example.svg
 ```
 
 ## Before opening the PR
 
 - Verify that the logo does not break the sizing of the README table or the website:
    - Preview the markdown on the README to verify the Logo column is correctly sized and does not overgrow from your entry.
-   - Run the site locally (`bun install && bun dev`, per `.nvmrc`/`package.json`) and confirm your row renders correctly, and that the logo isn't stretched or oversized.
+   - Run the site locally (`corepack enable && pnpm install && pnpm dev`, using the Node version in `.nvmrc`) and confirm your row renders correctly, and that the logo isn't stretched or oversized.
 - One entry (or one clearly related batch) per PR — it's much faster to review and merge than a
   PR that bundles many unrelated additions.
 - In the PR description, link the documentation you used to confirm passkey support, per the

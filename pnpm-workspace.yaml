@@ -1,0 +1,10 @@
+# Pin exact versions when adding dependencies.
+saveExact: true
+
+# Only install package versions published at least 7 days ago (value in minutes).
+minimumReleaseAge: 10080
+
+# Dependencies allowed to run install scripts. Review a package's script before adding it here.
+allowBuilds:
+  # Verifies and links the platform-specific esbuild binary.
+  esbuild: true
