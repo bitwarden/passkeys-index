@@ -86,7 +86,7 @@ pnpm dlx svgo --config svgo.config.mjs public/logos/example.svg -o public/logos/
 
 - Verify that the logo does not break the sizing of the README table or the website:
    - Preview the markdown on the README to verify the Logo column is correctly sized and does not overgrow from your entry.
-   - Run the site locally (`corepack enable && pnpm install && pnpm dev`, using the Node version in `.nvmrc`) and confirm your row renders correctly, and that the logo isn't stretched or oversized.
+   - Run the site locally (`corepack enable && pnpm install && pnpm dev`, using the Node version in `.nvmrc`; Node 25 and later don't include Corepack, so install it first with `npm install -g corepack`) and confirm your row renders correctly, and that the logo isn't stretched or oversized.
 - One entry (or one clearly related batch) per PR — it's much faster to review and merge than a
   PR that bundles many unrelated additions.
 - In the PR description, link the documentation you used to confirm passkey support, per the
