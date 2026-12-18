@@ -1,12 +1,18 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>bitwarden/renovate-config"],
-  "enabledManagers": ["bun", "github-actions"],
+  "enabledManagers": ["npm", "github-actions"],
   "packageRules": [
     {
-      "groupName": "bun minor",
-      "matchManagers": ["bun"],
+      "groupName": "npm minor",
+      "matchManagers": ["npm"],
       "matchUpdateTypes": ["minor", "patch"]
+    },
+    {
+      "description": "The pnpm version in packageManager is set by an AppSec-approved pin, so don't update it automatically",
+      "matchDepTypes": ["packageManager"],
+      "matchDepNames": ["pnpm"],
+      "enabled": false
     },
     {
       "groupName": "gh minor",

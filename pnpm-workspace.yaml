@@ -1,0 +1,11 @@
+# Pin exact versions when adding dependencies.
+saveExact: true
+
+# Only install package versions published at least 7 days ago (value in minutes).
+minimumReleaseAge: 10080
+
+# Install scripts are denied by default. Only set a package to true if install, build, or tests
+# fail without its script, and review the script first. Set it to false to deny it explicitly.
+allowBuilds:
+  # The postinstall only verifies and links the platform-specific binary. The build works without it.
+  esbuild: false
