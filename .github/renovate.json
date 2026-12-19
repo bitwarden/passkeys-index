@@ -1,15 +1,46 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>bitwarden/renovate-config"],
-  "enabledManagers": ["bun", "github-actions"],
+  "enabledManagers": [
+    "bun",
+    "custom.regex",
+    "github-actions"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Pinned pnpm dlx tool versions in the lint workflow and git hooks",
+      "managerFilePatterns": [
+        "/^\\.github/workflows/lint\\.yml$/",
+        "/^\\.githooks/pre-commit$/"
+      ],
+      "matchStrings": [
+        "(?<depName>prettier|cspell)@(?<currentValue>\\d+\\.\\d+\\.\\d+)"
+      ],
+      "datasourceTemplate": "npm"
+    },
+    {
+      "customType": "regex",
+      "description": "Pinned pnpm version provisioned through Corepack in the lint workflow",
+      "managerFilePatterns": ["/^\\.github/workflows/lint\\.yml$/"],
+      "matchStrings": ["PNPM_VERSION: (?<currentValue>\\d+\\.\\d+\\.\\d+)"],
+      "depNameTemplate": "pnpm",
+      "datasourceTemplate": "npm"
+    }
+  ],
   "packageRules": [
+    {
+      "groupName": "lint tooling",
+      "matchManagers": ["custom.regex"],
+      "matchPackageNames": ["prettier", "cspell", "pnpm"]
+    },
     {
       "groupName": "bun minor",
       "matchManagers": ["bun"],
       "matchUpdateTypes": ["minor", "patch"]
     },
     {
-      "groupName": "gh minor",
+      "groupName": "github-action minor",
       "matchManagers": ["github-actions"],
       "matchUpdateTypes": ["minor", "patch"]
     }
