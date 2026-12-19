@@ -28,7 +28,7 @@ that table, but the same fields apply everywhere.
 
 ## Entry Guidelines
 
-- **Logo** — an SVG in `public/logos/`, formatted like the template SVG: `public/logos/_template.svg` (see below).
+- **Logo** — an SVG in `public/logos/`, formatted like the template SVG: `public/logos/_placeholder.svg` (see below).
 - **Name** — the company or product's common name, not the domain (e.g. `Adobe`, not
    `account.adobe.com`).
 - **Site URL/Link** — prefer a link to *documentation proving passkey support* (a help center article, blog
@@ -64,7 +64,7 @@ This is the part reviewers will actually push back on, so do it up front:
 ## Adding a logo
 
 Logos live in `public/logos/<name>.svg`, named to match the entry (lowercase, hyphenated — e.g.
-`air-new-zealand.svg`, `boursobank.svg`). `public/logos/_template.svg` is the template for the background.
+`air-new-zealand.svg`, `boursobank.svg`). `public/logos/_placeholder.svg` is the template for the background.
 ```svg
 <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect width="20" height="20" rx="4" fill="#F3F6F9" />
