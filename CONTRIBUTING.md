@@ -1,5 +1,9 @@
 # Contributing to Passkey Index
 
+Our [Contributing Guidelines](https://contributing.bitwarden.com/contributing/) are located in our [Contributing Documentation](https://contributing.bitwarden.com/). The documentation also includes recommended tooling, code style tips, and lots of other great information to get you started.
+
+## Repo-specific guidelines
+
 Thanks for helping grow the list! This repo tracks sites, services, and software that support
 passkeys. Contributions happen via pull request against `README.md` — there's no backing database
 or CMS, the README tables *are* the data.

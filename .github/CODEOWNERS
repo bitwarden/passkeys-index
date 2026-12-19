@@ -7,6 +7,11 @@
 # Default file owners
 * @bitwarden/marketing-dev
 
+# Claude related files
+.claude/ @bitwarden/team-ai-sme
+.github/workflows/respond.yml @bitwarden/team-ai-sme
+.github/workflows/review-code.yml @bitwarden/team-ai-sme
+
 # Docker-related files
 **/Dockerfile @bitwarden/team-appsec @bitwarden/team-build-tooling
 **/*.dockerignore @bitwarden/team-appsec @bitwarden/team-build-tooling
