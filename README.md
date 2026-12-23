@@ -40,6 +40,7 @@ This is a living list. If you are aware of other solutions, websites or platform
 | ![logo](/public/logos/affirm.svg) | Affirm | [helpcenter.affirm.com](https://helpcenter.affirm.com/s/article/Set-up-a-Passkey) | ![Login](/public/tags/login.svg "Login") |
 | ![logo](/public/logos/air-new-zealand.svg) | Air New Zealand | [www.airnewzealand.com](https://www.airnewzealand.com/manage-multi-factor-authentication#passkeys) | ![Login](/public/tags/login.svg "Login") ![MFA](/public/tags/mfa.svg "MFA") |
 | ![logo](/public/logos/amazon.svg) | Amazon | [www.amazon.com](https://www.amazon.com/) | ![Login](/public/tags/login.svg "Login") |
+| ![logo](/public/logos/arabyhost.svg) | ArabyHost | [arabyhost.com/en/help/passkeys](https://arabyhost.com/en/help/passkeys/) | ![Login](/public/tags/login.svg "Login") |
 | ![logo](/public/logos/arpari.svg) | Arpari | [app.arpari.com/login](https://app.arpari.com/login) | ![Login](/public/tags/login.svg "Login") |
 | ![logo](/public/logos/authgear.svg)| Authgear | [accounts.portal.authgearapps.com/login](https://accounts.portal.authgearapps.com/login) | ![Login](/public/tags/login.svg "Login") |
 | ![logo](/public/logos/authentik.svg)| authentik | [docs.goauthentik.io](https://docs.goauthentik.io/docs/flow/stages/authenticator_validate/#passwordless-authentication) | ![Login](/public/tags/login.svg "Login") ![MFA](/public/tags/mfa.svg "MFA") |
