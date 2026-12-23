@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+  <rect width="20" height="20" fill="#062B30" rx="4"></rect>
+  <g transform="translate(3 2.38) scale(.07735)">
+    <path
+      fill="#fff"
+      fill-rule="evenodd"
+      d="M0 13Q0 0 13 0h21q13 0 13 13v44h87V13q0-13 13-13h21q13 0 13 13v171q0 13-13 13h-21q-13 0-13-13v-44H47v44q0 13-13 13H13q-13 0-13-13zm48 78h85q6 0 6 6v1q0 6-6 6H48q-6 0-6-6v-1q0-6 6-6z"
+    ></path>
+    <circle cx="125" cy="122" r="11" fill="#79E3CC"></circle>
+  </g>
+</svg>
