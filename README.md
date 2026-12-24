@@ -109,6 +109,7 @@ This is a living list. If you are aware of other solutions, websites or platform
 | ![logo](/public/logos/mercari.svg) | Mercari | [engineering.mercari.com](https://engineering.mercari.com/en/blog/entry/20230810-mercaris-passkey-adoption/) | ![Login](/public/tags/login.svg "Login") |
 | ![logo](/public/logos/microsoft.svg) | Microsoft | [microsoft.com](https://microsoft.com/) | ![Login](/public/tags/login.svg "Login") ![MFA](/public/tags/mfa.svg "MFA") |
 | ![logo](/public/logos/money-forward.svg) | Money Forward ID | [id.moneyforward.com/sign_in](https://id.moneyforward.com/sign_in) | ![Login](/public/tags/login.svg "Login") |
+| ![logo](/public/logos/moot.svg) | Moot | [moot.fyi/support](https://moot.fyi/support#passkeys) | ![Login](/public/tags/login.svg "Login") |
 | ![logo](/public/logos/namecheap.svg) | Namecheap | [www.namecheap.com](https://www.namecheap.com/support/knowledgebase/article.aspx/10102/45/how-can-i-use-the-u2f-method-for-twofactor-authentication/) | ![MFA](/public/tags/mfa.svg "MFA") |
 | ![logo](/public/logos/netfiles.svg) | netfiles | [www.netfiles.com](https://help.netfiles.de/en/creating-a-passkey-for-netfiles/) | ![Login](/public/tags/login.svg "Login") |
 | ![logo](/public/logos/nintendo.svg) | Nintendo | [www.nintendo.com](https://www.nintendo.com/) | ![Login](/public/tags/login.svg "Login") |
